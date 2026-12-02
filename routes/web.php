@@ -89,6 +89,7 @@ Route::middleware(['auth', 'role:applicant'])->prefix('applicant')->name('applic
     //Route::resource('documents', DocumentController::class); // App\Http\Controllers\DocumentController
 });
 
+
 //admin area
 Route::middleware(['auth', 'role:admin'])->prefix('admin')->name('admin.')->group(function () {
     Route::get('/dashboard', AdminDashboardController::class)->name('dashboard');
